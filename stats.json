@@ -1,40 +1,40 @@
 {
- "updated": "2026-11-23T08:31+01:00",
+ "updated": "2026-12-26T11:11+01:00",
  "networks": {
   "instagram": {
    "status": "ok",
-   "followers": 6725,
-   "views": 2373698,
-   "comments": 4334,
-   "posts": 56
+   "followers": 13780,
+   "views": 5355790,
+   "comments": 10891,
+   "posts": 122
   },
   "facebook": {
    "status": "ok",
-   "followers": 15,
-   "views": 14677,
-   "comments": 0,
-   "posts": 57
+   "followers": 95,
+   "views": 101590,
+   "comments": 83,
+   "posts": 125
   },
   "youtube": {
    "status": "ok",
-   "followers": 237,
-   "views": 185046,
-   "comments": 308,
-   "posts": 55
+   "followers": 501,
+   "views": 409172,
+   "comments": 591,
+   "posts": 122
   },
   "tiktok": {
    "status": "partial",
-   "followers": 2348,
-   "likes": 17400,
-   "posts": 53,
+   "followers": 3320,
+   "likes": 26800,
+   "posts": 122,
    "views": null,
    "comments": null
   }
  },
  "total": {
-  "followers": 9325,
-  "views": 2573421,
-  "comments": 4642
+  "followers": 17696,
+  "views": 5866552,
+  "comments": 11565
  },
  "note": "TikTok: visualizaciones y comentarios pendientes (no públicos); el total los excluye."
 }
